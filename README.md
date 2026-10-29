@@ -29,7 +29,7 @@ My primary focus is delivering exceptional mobile experiences, while supporting 
 
 ### Backend Development (Supplementary)
 - **TypeScript**: Express.js • RESTful APIs
-- **Python**: FastAPI • Basic async patterns
+- **Python**: FastAPI • Async patterns
 - Database Integration & API design
 
 ---
