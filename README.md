@@ -2,7 +2,7 @@
 
 # 👋 Mujahid Amin
 
-**Mobile Engineer** | **Backend Developer**
+**Software Engineer** | **Mobile and Backend**
 
 > Building beautiful, performant mobile applications with 2+ years of experience
 
